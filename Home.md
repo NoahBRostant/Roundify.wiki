@@ -1,3 +1,5 @@
+<img align="center" src="https://github.com/NoahBRostant/Roundify/blob/main/images/RoundifyBannerSmallRoundv2.png?raw=true"></img>
+
 <h2 id="about">What is Roundify?</h2>
                 <p>Roundify is an application/skin built for Rainmeter 
 that allows the user to change the corner radius of their display. 
