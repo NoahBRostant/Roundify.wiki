@@ -1,12 +1,4 @@
-<svg fill="none" viewBox="0 0 600 300" width="600" height="300" xmlns="http://www.w3.org/2000/svg">
-  <foreignObject width="100%" height="100%">
-    <div xmlns="http://www.w3.org/1999/xhtml">
-      <style>
-        .logo {
-          border-radius: 20px;
-        }
-      </style>
-      <img class="logo" align="center" src="https://github.com/NoahBRostant/Roundify/blob/main/images/Logo_BlueBG.png?raw=true" width="80%" height="auto"></img>
+<img class="logo" align="center" src="https://github.com/NoahBRostant/Roundify/blob/main/images/Logo_BlueBG.png?raw=true" width="80%" height="auto"></img>
       <p align="center">
         <a href="https://github.com/noahbrostant/Roundify/releases/latest"><img style="margin-left: 2px; margin-right: 2px;" alt="GitHub release (latest SemVer)" src="https://img.shields.io/github/v/release/noahbrostant/Roundify?sort=semver"></a>
         <a href="https://github.com/noahbrostant/Roundify/releases/latest"><img style="margin-left: 2px; margin-right: 2px;" alt="GitHub all releases" src="https://img.shields.io/github/downloads/noahbrostant/Roundify/total"></a>
@@ -28,6 +20,3 @@
       <br>
       <br>
       <div class="Line LS-100P LW-SM LA-Center"></div>
-    </div>
-  </foreignObject>
-</svg>
