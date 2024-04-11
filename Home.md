@@ -1,4 +1,4 @@
-<h1 align="center">Welcome to the Roundify wiki!<\h1>
+<h1 align="center">Welcome to the Roundify wiki!
 
 ## What is Roundify?
 
