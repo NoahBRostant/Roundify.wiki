@@ -12,7 +12,7 @@ like a very versatile program to write in and allowed me to very quickly
                     This is however my first time programming a 
 Rainmeter program so there was a lot to learn. Rainmeter does have a 
 very strong and helpful community that helped me along the way and I'll 
-give special thanks to them <test class="fas fa-link fa-xs"></test><a href="https://noahbrostant.github.io/Huebic/roundify.html/#special-thanks">here</a>.</p>
+give special thanks to them <test class="fas fa-link fa-xs"></test><a href="#special-thanks">here</a>.</p>
                 <h2>Features</h2>
                 <ul>
                     <li>- <linki class="fas fa-link fa-xs"></linki><a href="#corner-radius">Corner Radius</a>.</li>
