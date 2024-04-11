@@ -32,6 +32,7 @@ Roundify skin and how to correctly and efficiently use it to customize
 your windows desktop experience.</p>
                 <div class="Line LS-25P LW-SM"></div>
                 <h2>Settings</h2>
+<img src="https://github.com/NoahBRostant/Huebic/blob/main/img/Roundify/Screenshot%202021-11-29%20153919.png?raw=true" alt"General Settings Menu">
                 <div class="Line LS-25P LW-SM"></div>
                 <h3 id="corner-radius">Corner Radius</h3>
                 <h4>Description</h4>
@@ -47,7 +48,7 @@ value before you clicked to change.</p>
 should you type in a value higher than this it will automatically change
  to the highest possible value "100".</p>
                 <h4>Gallery</h4>
-                <img src="Roundify%20Docs_files/Screenshot%202021-11-29%20205321.png" alt="Corner_Radius.png">
+                <img src="https://github.com/NoahBRostant/Huebic/blob/main/img/Roundify/Screenshot%202021-11-29%20205321.png?raw=true" alt="Corner_Radius.png">
                 <br>
                 <br>
                 <div class="Line LS-25P LW-SM"></div>
@@ -67,7 +68,7 @@ any time to exit the window and revert to the previous colour.</p>
 order for the Setting to work. An install button will appear over the 
 setting if it is not found in the skins directory. Just click the 
 install button and it should install and run as normal.</p>
-                <img src="Roundify%20Docs_files/Screenshot%202021-11-29%20220259.png" alt="Corner_Colour.png">
+                <img src="https://github.com/NoahBRostant/Huebic/blob/main/img/Roundify/Screenshot%202021-11-29%20220259.png?raw=true" alt="Corner_Colour.png">
                 <br>
                 <br>
                 <div class="Line LS-75P LW-SM"></div>
