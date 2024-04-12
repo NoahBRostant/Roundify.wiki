@@ -121,7 +121,7 @@ program and remove it from the programs and downloads folders.</p>
                     </tr>
                     <tr>
                         <td>Roundify-beta</td>
-                        <td><a href="https://github.com/NoahBRostant/Roundify-RM/releases/download/v1.0.0-beta.4/Roundify_1.0.0-beta.5.rmskin" target="_blank"><down class="fas fa-download"></down> v1.0.0-beta.5</a></td>
+                        <td><a href="https://github.com/NoahBRostant/Roundify/releases/download/v1.0.0-beta.5/Roundify_1.0.0-beta.5.rmskin" target="_blank"><down class="fas fa-download"></down> v1.0.0-beta.5</a></td>
                         <td>1.66MB</td>
                         <td>.rm</td>
                         <td>8/12/2021</td>
