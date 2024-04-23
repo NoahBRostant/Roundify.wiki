@@ -1,5 +1,5 @@
 <p align="center">
-    <img class="logo" width="80%" align="center" src="https://github.com/NoahBRostant/Roundify/blob/main/images/Logo_BlueBGRounded.png?raw=true"></img>
+    <img class="logo" align="center" src="https://github.com/NoahBRostant/Roundify/blob/main/images/Logo_BlueBGRounded.png?raw=true"></img>
 </p>
 <p align="center">
         <a href="https://github.com/noahbrostant/Roundify/releases/latest"><img style="margin-left: 2px; margin-right: 2px;" alt="GitHub release (latest SemVer)" src="https://img.shields.io/github/v/release/noahbrostant/Roundify?sort=semver"></a>
